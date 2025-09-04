@@ -1,0 +1,35 @@
+html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> WELCOME TO MY WEBSITE </title>
+  </head>
+  <body style="background-color: aquamarine;">
+ <h1> THIS IS OBASCO'S WEBSITE.</h1>
+ <p> To prove that you know OBASCO, fill the form below.</p>
+<form>
+    <label for="name">NAME:</label>
+    <input type="text" id="name"><br><br>
+    <label for="CLASS">CLASS:</label>
+    <input type="text" id="CLASS"><br><br>
+    <label type="age">AGE:</label>
+    <input type="age" id="age"><br><br>
+    <label for="gender">GENDER:</label>
+    <input type="gender" id="gender"><br><br>
+    <label for="email">EMAIL:</label>
+    <input type="email" id="email"><br><br>
+    <label for="your status">YOUR STATUS:</label>
+    <input type="text" id="your status"><br><br>
+    <label for="what you know about OBASCO">WHAT YOU KNOW ABOUT OBASCO:</label>
+    <input type="text" id="what you know about OBASCO"><br></br>
+    <label for="who is he to you">WHO IS HE TO YOU:</label>
+    <input type="texts" id="who is he to you"><br><br>
+    <label for="colour">HIS BEST COLOUR:</label>
+    <input type="color" id="his best colour"><br><br>
+    <input type="submit" value="SUBMIT TO OBASCO"
+  </form>
+  <h3>NOTE: YOUR STATUS IS TALKING ABOUT YOUR LEVEL AS A STUDENT OR OCCUPATION AS AN EMPLOYER.</h3>
+  <footer><p style="text-align: center;font-weight: bold;"> BUILT BY OBASCO</p></footer>
+  </body>
+  </html>
+  
